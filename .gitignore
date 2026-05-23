@@ -1,0 +1,9 @@
+# Mengabaikan file executable Windows
+*.exe
+
+# Mengabaikan biner hasil kompilasi Linux/Ubuntu
+server
+client
+
+# Mengabaikan file objek sementara
+*.o
